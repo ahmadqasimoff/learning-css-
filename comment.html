@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Configuration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f5faff;
+            display: flex;
+            justify-content: center;
+            padding: 40px 10px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            animation: fade 0.4s ease-in-out;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #009688;
+            font-size: 35px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        h3 {
+            margin: 8px 0;
+            color: #444;
+            font-size: 19px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        pre {
+            background: #272822;
+            color: #e3e3e3;
+            padding: 17px;
+            border-radius: 6px;
+            font-size: 14.5px;
+            overflow-x: auto;
+            margin-top: 10px;
+        }
+
+        .tip {
+            background: #ddf7ff;
+            border-left: 4px solid #03a9f4;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .wrong {
+            background: #ffe0e0;
+            border-left: 4px solid #ff4f4f;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .actions {
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        button {
+            padding: 12px 28px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            background: #009688;
+            color: white;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #00796b;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Comments</h1>
+        <p>CSS comments are used to explain code & improve readability. Browsers ignore them, meaning they do not affect page styling.</p>
+
+        <div class="tip">
+            ✅ Shortcut: <b>CTRL + /</b> to toggle comment in most code editors.
+        </div>
+
+        <h3>✅ Correct CSS Comment:</h3>
+        <pre>
+/* This is a valid CSS comment */
+        </pre>
+
+        <h3>❌ Wrong CSS Comment:</h3>
+        <div class="wrong">
+            // This is NOT valid in CSS
+        </div>
+
+        <h2 style="margin-top: 20px;">Example in a CSS Document:</h2>
+        <pre>
+/* This is a comment */
+body {
+    background-color: lightblue; /* inline comment */
+}
+
+/* Styling heading */
+h1 {
+    color: navy;
+    margin-left: 20px;
+}
+        </pre>
+
+        <h2 style="margin-top:20px;">Where can we use CSS comments?</h2>
+        <ul style="margin-left:18px; margin-top:8px; line-height:1.7;">
+            <li>Above a block of code</li>
+            <li>Inside a line</li>
+            <li>To disable CSS rules temporarily</li>
+            <li>To explain custom logic</li>
+        </ul>
+
+        <h2 style="margin-top:20px;">Disable a CSS Style (Developer Trick)</h2>
+        <pre>
+/* h1 {
+    color: red;
+} */
+        </pre>
+
+        <p>This is useful when testing theme colors or layouts.</p>
+
+        <div class="actions">
+            <button onclick="history.back()">Go Back</button>
+            <button onclick="window.location.href='error.html'">Next</button>
+        </div>
+    </div>
+</body>
+</html>

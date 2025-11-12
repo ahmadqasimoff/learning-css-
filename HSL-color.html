@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSL Color Model</title>
+    <style>
+        /* ===== Global Styling ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f9fc;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: hsl(140, 60%, 45%);
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-top: 25px;
+            color: #222;
+        }
+
+        .section {
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        /* ===== Color Boxes ===== */
+        .color-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        /* ===== Code Style ===== */
+        pre {
+            background: #0b1220;
+            color: #d7e8ff;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        /* ==== Color Preview (Live) ==== */
+        #preview {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            border: 2px solid #111;
+            margin-top: 10px;
+        }
+        .btn {
+            border: 0;
+            background: linear-gradient(180deg,#4a90e2,#357abd);
+            color: #fff;
+            padding: 0.55rem 0.9rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 10px 5px 0 0;
+        }
+        botton[type="button"] {
+            display: inline-block;
+            margin: 10px 5px 0 0;
+            padding: 12px 28px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+            background-color: #2867ff;
+            color: #fff;
+            border: none;
+            border-radius: 25px;    
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HSL Color Model</h1>
+    <h4>HSL stands for Hue, Saturation, and Lightness.</h4>
+
+    <div class="section">
+        <p>The HSL color model represents colors using three components: <strong>Hue</strong>, <strong>Saturation</strong>, and <strong>Lightness</strong>. It is commonly used in web design because it’s easy to visualize and adjust brightness + color intensity.</p>
+    </div>
+
+    <div class="section">
+        <h2>Components of HSL</h2>
+        <ul>
+            <li><strong>Hue:</strong> Represents the type of color (0–360 degrees)</li>
+            <li><strong>Saturation:</strong> Intensity of the color (0%–100%)</li>
+            <li><strong>Lightness:</strong> Brightness from black to white (0%–100%)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>HSL Examples</h2>
+        <div class="color-row">
+            <div class="box" style="background: hsl(0, 100%, 50%);">Red</div>
+            <div class="box" style="background: hsl(120, 100%, 50%);">Green</div>
+            <div class="box" style="background: hsl(240, 100%, 50%);">Blue</div>
+            <div class="box" style="background: hsl(60, 100%, 50%); color:#000">Yellow</div>
+            <div class="box" style="background: hsl(300, 100%, 50%);">Magenta</div>
+            <div class="box" style="background: hsl(200, 100%, 50%);">Cyan</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Lightness Comparison</h2>
+        <div class="color-row">
+            <div class="box" style="background:hsl(200,100%,20%);">20%</div>
+            <div class="box" style="background:hsl(200,100%,40%);">40%</div>
+            <div class="box" style="background:hsl(200,100%,60%); color:#000">60%</div>
+            <div class="box" style="background:hsl(200,100%,80%); color:#000">80%</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Code Example</h2>
+        <pre>
+.element {
+    background-color: hsl(0, 100%, 50%); /* Red */
+}
+
+.element2 {
+    background-color: hsl(120, 100%, 50%); /* Green */
+}
+        </pre>
+    </div>
+
+    <div class="section">
+        <h2>Try Your Own HSL Color</h2>
+        <label>Hue (0–360):</label>
+        <input type="range" id="h" min="0" max="360" value="200"><br><br>
+
+        <label>Saturation (0–100%):</label>
+        <input type="range" id="s" min="0" max="100" value="50"><br><br>
+
+        <label>Lightness (0–100%):</label>
+        <input type="range" id="l" min="0" max="100" value="50"><br><br>
+
+        <div id="preview"></div>
+    </div>
+<botton class="btn" onclick="history.back()">Go Back</botton>
+<botton type="button" onclick="window.location.href='Background-color.html'">Next</botton>
+    <script>
+        // Live Color Preview
+        const h = document.getElementById("h");
+        const s = document.getElementById("s");
+        const l = document.getElementById("l");
+        const preview = document.getElementById("preview");
+
+        function updatePreview() {
+            preview.style.background = `hsl(${h.value},${s.value}%,${l.value}%)`;
+        }
+
+        h.oninput = s.oninput = l.oninput = updatePreview;
+        updatePreview();
+    </script>
+
+</body>
+</html>

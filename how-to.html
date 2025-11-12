@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Configuration</title>
+
+<style>
+    /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #eef3ff;
+    color: #1f2642;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Wrapper box */
+.wrapper {
+    background: #ffffff;
+    width: 80%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.10);
+}
+
+/* Headers */
+h1 {
+    text-align: center;
+    color: #2962ff;
+    margin-bottom: 15px;
+    font-size: 2.2rem;
+}
+
+h2 {
+    color: #ff3333;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+/* Paragraphs */
+p {
+    margin: 8px 0;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Code highlight */
+code {
+    background: rgba(44, 85, 255, 0.1);
+    padding: 3px 6px;
+    border-radius: 6px;
+}
+
+/* Code block */
+pre {
+    background: #202741;
+    color: #e3e8ff;
+    padding: 14px;
+    border-radius: 8px;
+    margin: 10px 0;
+    overflow-x: auto;
+}
+
+/* Button */
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 10px 35px;
+    background: #2962ff;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #0d3bcf;
+    transform: translateY(-2px);
+}
+
+</style>
+   
+
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>How to Add CSS</h1>
+        <p>When a browser reads a style sheet, it will format the HTML document according to the information in the style sheet.</p>
+        
+        <h2>External CSS</h2>
+        <p>External CSS is used to define styles for multiple pages. To use external CSS, create a separate CSS file and link it to your HTML document using the <code>&lt;link&gt;</code> element in the <code>&lt;head&gt;</code> section.</p>
+
+        <p>Example of linking an external CSS file:</p>
+        <pre>
+&lt;link rel="stylesheet" href="styles.css"&gt;
+        </pre>
+
+        <p>Using CSS, you can set the style of your HTML elements across multiple pages.</p>
+
+        <h2>Internal CSS</h2>
+        <p>Internal CSS is used to define a style for a single HTML page. To use internal CSS, add a <code>&lt;style&gt;</code> element to the <code>&lt;head&gt;</code> section of the HTML page. You can write all CSS rules inside this element.</p>
+        <p>This is an example of internal CSS.</p>
+
+        <h2>Inline CSS</h2>
+        <p>Inline CSS is used to apply a unique style to a single HTML element. Add the style attribute to the element.</p>
+        <p style="color:blue;">This is an example of inline CSS.</p>
+
+        <button type="button" onclick="window.location.href='comment.html'">Next ➜</button>
+    </div>
+
+</body>
+</html>

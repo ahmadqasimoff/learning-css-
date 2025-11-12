@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HEX Color Model</title>
+
+    <!-- 🌈 Modern CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.10);
+        }
+
+        h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+            color: #2867ff;
+        }
+
+        h2 {
+            margin-top: 25px;
+            background: #2867ff;
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        ul {
+            margin-top: 15px;
+            padding-left: 25px;
+            list-style: square;
+        }
+
+        li {
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .color-box {
+            width: 100px;
+            height: 45px;
+            border-radius: 8px;
+            margin-top: 8px;
+            border: 2px solid #222;
+        }
+
+        /* 🔥 Code block styling */
+        pre {
+            background: #222;
+            color: #00ffea;
+            padding: 18px;
+            font-size: 15px;
+            overflow-x: auto;
+            border-left: 5px solid #2867ff;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .example-card {
+            background: #ffffff;
+            border-left: 6px solid #ff9800;
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 18px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+        .btn {
+            display: inline-block;
+            margin: 30px 10px 0 0;
+            padding: 12px 28px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+            background-color: #2867ff;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        botton[type="botton"]:hover {
+            background-color: #1a4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>HEX Color Model</h1>
+    <p>
+        The HEX color model represents colors using hexadecimal values. 
+        A HEX code starts with <b>#</b> followed by 6 hexadecimal numbers.
+    </p>
+
+    <h2>How It Works</h2>
+    <p>
+        Each two digits represent:
+        <b>Red</b>, <b>Green</b>, and <b>Blue</b>.
+        Example:
+        <br> <b>#FF0000 = Red</b>
+        <br> <b>#00FF00 = Green</b>
+        <br> <b>#0000FF = Blue</b>
+    </p>
+
+    <h2>Examples</h2>
+    <ul>
+        <li>Red: #FF0000
+            <div class="color-box" style="background:#FF0000;"></div>
+        </li>
+        <li>Green: #00FF00
+            <div class="color-box" style="background:#00FF00;"></div>
+        </li>
+        <li>Blue: #0000FF
+            <div class="color-box" style="background:#0000FF;"></div>
+        </li>
+        <li>Yellow: #FFFF00
+            <div class="color-box" style="background:#FFFF00;"></div>
+        </li>
+        <li>Cyan: #00FFFF
+            <div class="color-box" style="background:#00FFFF;"></div>
+        </li>
+        <li>Magenta: #FF00FF
+            <div class="color-box" style="background:#FF00FF;"></div>
+        </li>
+        <li>White: #FFFFFF
+            <div class="color-box" style="background:#FFFFFF;"></div>
+        </li>
+        <li>Black: #000000
+            <div class="color-box" style="background:#000000;"></div>
+        </li>
+        <li>Orange: #FFA500
+            <div class="color-box" style="background:#FFA500;"></div>
+        </li>
+        <li>Purple: #800080
+            <div class="color-box" style="background:#800080;"></div>
+        </li>
+    </ul>
+
+    <h2>Example Usage in CSS</h2>
+
+    <div class="example-card">
+        <b>Example 1</b>
+        <pre>
+.box1 {
+    background-color: #FF5733;
+}
+        </pre>
+    </div>
+
+    <div class="example-card">
+        <b>Example 2</b>
+        <pre>
+.box2 {
+    border: 3px solid #0066FF;
+}
+        </pre>
+    </div>
+
+    <div class="example-card">
+        <b>Example 3</b>
+        <pre>
+.text {
+    color: #9400D3;
+}
+        </pre>
+    </div>
+
+</div>
+<botton class="btn" onclick="history.back()">Go Back</botton>
+<botton type="button" onclick="window.location.href='HSL-color.html'">next</botton>
+</body>
+</html>

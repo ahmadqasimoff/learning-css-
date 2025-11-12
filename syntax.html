@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete CSS Guide</title>
+
+    <style>
+        :root {
+            --primary: #2962ff;
+            --secondary: #4caf50;
+            --background: #f6f8fc;
+            --text: #333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: var(--background);
+            padding: 30px;
+            line-height: 1.6;
+            color: var(--text);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+        }
+
+        #main-heading {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2.3rem;
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        .features {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .features li {
+            background: var(--card-bg);
+            padding: 14px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .features li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+        }
+
+        ul {
+            margin: 10px 0 30px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            padding: 14px 35px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 25px;
+            display: block;
+            margin: auto;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+        }
+
+        button:hover {
+            background: #0039cb;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            #main-heading {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="main-heading">CSS Selectors and Properties Guide</h1>
+        
+        <section class="examples">
+            <h2>Common CSS Selectors</h2>
+            <ul class="features">
+                <li>Element Selectors (e.g., body, h1, p)</li>
+                <li>Class Selectors (start with .)</li>
+                <li>ID Selectors (start with #)</li>
+                <li>Attribute Selectors ([attribute="value"])</li>
+            </ul>
+
+            <h2>Advanced CSS Selectors</h2>
+            <ul class="features">
+                <li>Child Selectors (e.g., div > p)</li>
+                <li>Sibling Selectors (e.g., h2 ~ p)</li>
+                <li>Pseudo-classes (e.g., a:hover, li:nth-child(odd))</li>
+                <li>Pseudo-elements (e.g., ::before, ::after)</li>
+            </ul>
+        </section>
+
+        <ul> 
+            <li>The selector points to the HTML element you want to style.</li>
+            <li>The declaration block contains one or more declarations separated by semicolons.</li>
+            <li>Each declaration includes a CSS property name and a value, separated by a colon.</li>
+            <li>Multiple CSS declarations are separated with semicolons, and declaration blocks are surrounded by curly braces.</li>
+        </ul>
+
+        <button type="button" onclick="window.location.href='selector.html'">Next</button>
+    </div>
+</body>
+</html>

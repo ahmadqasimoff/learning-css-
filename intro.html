@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intro to CSS</title>
+
+<style>
+/* ========= ROOT VARIABLES ========= */
+:root {
+    --primary-color: #2962ff;
+    --secondary-color: #1565c0;
+    --card-bg: #ffffff;
+    --background-color: #f5f5f5;
+    --text-color: #333;
+}
+
+/* ========= DARK MODE COLORS ========= */
+.dark {
+    --primary-color: #00e5ff;
+    --secondary-color: #0099aa;
+    --card-bg: #222831;
+    --background-color: #161b22;
+    --text-color: #f0f0f0;
+}
+
+/* ========= RESET ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========= BODY ========= */
+body {
+    background-color: var(--background-color);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+/* ========= CONTAINER ========= */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+/* ========= HEADINGS ========= */
+h1 {
+    color: var(--primary-color);
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-top: 25px;
+    color: var(--secondary-color);
+}
+
+/* ========= PRE CODE BLOCK ========= */
+pre {
+    background-color: #f0f2f5;
+    padding: 15px;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 8px;
+    margin: 20px 0;
+    overflow-x: auto;
+    font-family: Consolas;
+}
+
+/* ========= NAVIGATION ========= */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.nav a {
+    background: var(--primary-color);
+    padding: 8px 14px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* ========= CARDS ========= */
+.card {
+    background: var(--card-bg);
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ========= TABLE ========= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* ========= BUTTONS ========= */
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 35px;
+    font-size: 16px;
+    cursor: pointer;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* ========= BACK TO TOP ========= */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 15px;
+    background: var(--primary-color);
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>CSS Basics</h1>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#what">What is CSS?</a>
+        <a href="#syntax">Syntax</a>
+        <a href="#selectors">Selectors</a>
+        <a href="#colors">Colors</a>
+        <a href="#example">Examples</a>
+    </div>
+
+    <h2 id="what">What is CSS?</h2>
+    <div class="card">
+        CSS stands for Cascading Style Sheets. It controls the look, design, layout, and colors of a webpage.
+    </div>
+
+    <h2 id="syntax">CSS Syntax</h2>
+    <pre>
+selector {
+    property: value;
+}
+    </pre>
+
+    <h2 id="selectors">Common CSS Selectors</h2>
+    <table>
+        <tr><th>Selector</th><th>Example</th><th>Description</th></tr>
+        <tr><td>Element</td><td>p { }</td><td>Targets all &lt;p&gt; tags</td></tr>
+        <tr><td>Class</td><td>.box { }</td><td>Targets class="box"</td></tr>
+        <tr><td>ID</td><td>#header { }</td><td>Targets id="header"</td></tr>
+        <tr><td>Universal</td><td>* { }</td><td>Targets everything</td></tr>
+    </table>
+
+    <h2 id="colors">Color Values</h2>
+
+    <div class="card">
+        <strong>HEX:</strong> #ff0000<br>
+        <strong>RGB:</strong> rgb(255,0,0)<br>
+        <strong>HSL:</strong> hsl(0, 100%, 50%)
+    </div>
+
+    <h2 id="example">Example CSS Code</h2>
+    <pre>
+body {
+    background-color: blue;
+}
+h1 {
+    color: white;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    border: 4px outset beige;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+    </pre>
+
+    <button onclick="history.back()">Go Back</button>
+    <button onclick="location.href='syntax.html'">Next</button>
+    <button onclick="toggleDark()">Toggle Dark Mode</button>
+
+</div>
+
+<div id="topBtn" onclick="scrollTo(0,0)">↑</div>
+
+<script>
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>

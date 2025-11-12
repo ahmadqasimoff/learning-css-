@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RGB & RGBA Color Examples</title>
+
+  <!-- If you still use styles.css keep the link; files that fail to load can break layout.
+       If you don't have styles.css remove this link or make sure the file exists. -->
+
+  <style>
+    /* Reset & safe defaults */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      line-height: 1.4;
+      color: #1f2d3d;
+      background: linear-gradient(180deg,#f3f7fb,#ffffff);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding: 1rem;
+    }
+
+    /* Page container */
+    .page {
+      max-width: 1000px;
+      margin: 1.25rem auto;
+      padding: 1.5rem;
+      background: linear-gradient(180deg,#ffffff,#fbfdff);
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(16,24,40,0.06);
+      min-height: 60vh; /* prevents collapse on short content */
+    }
+
+    h1 { font-size: 1.5rem; margin: 0 0 0.5rem; }
+    h2 { font-size: 1.125rem; margin: 1rem 0 0.5rem; }
+
+    p { margin: 0 0 0.75rem; color: rgba(31,45,61,0.9); }
+
+    .intro { text-align: left; margin-bottom: 1rem; }
+
+    /* Colors grid */
+    .colors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+      align-items: start;
+    }
+
+    .color-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 0.9rem;
+      border: 1px solid rgba(16,24,40,0.04);
+      box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      min-height: 72px;
+    }
+
+    .swatch {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.08);
+      flex: 0 0 64px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.5);
+    }
+
+    /* visible checkerboard for transparent swatches */
+    .swatch.transparent {
+      background-image:
+        linear-gradient(45deg, #eee 25%, transparent 25%),
+        linear-gradient(-45deg, #eee 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #eee 75%),
+        linear-gradient(-45deg, transparent 75%, #eee 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+    }
+
+    .color-info { font-size: 0.95rem; color: var(--text, #1f2d3d); }
+    .muted { color: rgba(31,45,61,0.6); font-size: 0.9rem; display:block; margin-top:4px; }
+
+    pre.example {
+      background: #0b1220;
+      color: #dbeafe;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      overflow-y: auto;
+      max-height: 260px; /* prevents huge pre from pushing layout off-screen */
+      white-space: pre-wrap;
+    }
+
+    .nav {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+
+    /* Button styles so they are visible and accessible */
+    .btn {
+      border: 0;
+      background: linear-gradient(180deg,#4a90e2,#357abd);
+      color: #fff;
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(53,122,189,0.18);
+      transition: transform .08s ease, box-shadow .12s ease, opacity .08s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn[disabled] { opacity: .6; cursor:not-allowed; }
+
+    /* Responsive tweaks */
+    @media (max-width:420px){
+      .page { padding: 1rem; margin: 0.8rem auto; }
+      .swatch { width:56px; height:56px; flex:0 0 56px; }
+      h1 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section>
+      <h1>RGB &amp; RGBA — Color Examples</h1>
+      <p>The RGB color model adds Red, Green and Blue light to create colors. Each channel uses values 0–255. RGBA extends RGB with an alpha channel (opacity) between 0 and 1.</p>
+
+      <h2>RGB Examples</h2>
+      <div class="colors-grid" aria-label="RGB colors">
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(255,0,0)"></div>
+          <div class="color-info"><strong>Red</strong><div class="muted">rgb(255, 0, 0)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(0,255,0)"></div>
+          <div class="color-info"><strong>Green</strong><div class="muted">rgb(0, 255, 0)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(0,0,255)"></div>
+          <div class="color-info"><strong>Blue</strong><div class="muted">rgb(0, 0, 255)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(255,255,0)"></div>
+          <div class="color-info"><strong>Yellow</strong><div class="muted">rgb(255, 255, 0)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(0,255,255)"></div>
+          <div class="color-info"><strong>Cyan</strong><div class="muted">rgb(0, 255, 255)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(255,0,255)"></div>
+          <div class="color-info"><strong>Magenta</strong><div class="muted">rgb(255, 0, 255)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(255,255,255); border:1px solid #ddd"></div>
+          <div class="color-info"><strong>White</strong><div class="muted">rgb(255, 255, 255)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgb(0,0,0)"></div>
+          <div class="color-info"><strong>Black</strong><div class="muted">rgb(0, 0, 0)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:1.25rem;">
+      <h2>RGBA Examples</h2>
+      <div class="colors-grid" aria-label="RGBA colors">
+        <div class="color-card">
+          <div class="swatch" style="background: rgba(255,0,0,0.5)"></div>
+          <div class="color-info"><strong>Red 50%</strong><div class="muted">rgba(255, 0, 0, 0.5)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgba(0,255,0,0.75)"></div>
+          <div class="color-info"><strong>Green 75%</strong><div class="muted">rgba(0, 255, 0, 0.75)</div></div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background: rgba(0,0,255,0.25)"></div>
+          <div class="color-info"><strong>Blue 25%</strong><div class="muted">rgba(0, 0, 255, 0.25)</div></div>
+        </div>
+
+        <div class="color-card">
+          <!-- transparent swatch shows checkerboard pattern behind it -->
+          <div class="swatch transparent" style="background: rgba(0,0,0,0)"></div>
+          <div class="color-info"><strong>Transparent</strong><div class="muted">rgba(0, 0, 0, 0)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:1.25rem;">
+      <h2>Code Example</h2>
+      <pre class="example">.example {
+  background-color: rgb(100, 150, 200); /* RGB color */
+  background-color: rgba(100, 150, 200, 0.5); /* RGBA color with 50% opacity */
+}</pre>
+    </section>
+
+    <div class="nav">
+      <button class="btn" onclick="history.back()">Go Back</button>
+      <button class="btn" onclick="location.href='color-HEX.html'">Next</button>
+    </div>
+  </main>
+</body>
+</html>

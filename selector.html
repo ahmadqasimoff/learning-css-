@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete CSS Guide</title>
+</head>
+<style> 
+  /* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f3f6fc;
+    padding: 30px;
+    color: #222;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #2962ff;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Container grid layout */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    margin: 20px auto;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.card h2 {
+    color: #e53935;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+/* Code blocks */
+pre {
+    background: #161a25;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 0.9rem;
+}
+
+/* Notes Section */
+.notes {
+    background: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.notes h2 {
+    color: #2962ff;
+    margin-bottom: 10px;
+}
+
+.notes ul {
+    margin-left: 20px;
+}
+
+.notes li {
+    margin: 6px 0;
+}
+
+/* Button */
+button {
+    display: block;
+    margin: 30px auto;
+    background: #2962ff;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #173e99;
+}
+
+</style>
+<body>
+
+    <header>
+        <h1>CSS Selectors & Properties Guide</h1>
+        <p class="subtitle">A beginner-friendly visual explanation</p>
+    </header>
+
+    <section class="container">
+
+        <div class="card">
+            <h2>Element Selectors</h2>
+            <p>Selects HTML elements directly by name.</p>
+            <pre><code>
+p {
+  color: blue;
+}
+            </code></pre>
+        </div>
+
+        <div class="card">
+            <h2>Class Selectors</h2>
+            <p>Used when styling multiple elements.</p>
+            <pre><code>
+.title {
+  font-size: 24px;
+}
+            </code></pre>
+        </div>
+
+        <div class="card">
+            <h2>ID Selectors</h2>
+            <p>Used for unique single elements.</p>
+            <pre><code>
+#main {
+  background: yellow;
+}
+            </code></pre>
+        </div>
+
+        <div class="card">
+            <h2>Pseudo-Classes</h2>
+            <p>Style elements in specific states.</p>
+            <pre><code>
+a:hover {
+  color: red;
+}
+            </code></pre>
+        </div>
+
+        <div class="card">
+            <h2>Pseudo-Elements</h2>
+            <p>Style parts of elements.</p>
+            <pre><code>
+p::first-letter {
+  font-size: 40px;
+}
+            </code></pre>
+        </div>
+
+        <div class="card">
+            <h2>Child Selectors</h2>
+            <p>Selects direct children only.</p>
+            <pre><code>
+div > p {
+  color: green;
+}
+            </code></pre>
+        </div>
+
+    </section>
+
+    <section class="notes">
+        <h2>Important Notes</h2>
+        <ul>
+            <li>The selector points to the element you want to style.</li>
+            <li>Each declaration includes a property and a value.</li>
+            <li>Multiple declarations end with semicolons.</li>
+            <li>Declaration blocks use curly braces { }.</li>
+        </ul>
+    </section>
+
+    <button onclick="window.location.href='how-to.html'">Next Page ➜</button>
+
+</body>
+</html>
